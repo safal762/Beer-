@@ -12,6 +12,7 @@ html, body {
 }
 body{
   overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 .main{
   width: 100%;
